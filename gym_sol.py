@@ -10,4 +10,4 @@ class Socio:
 		return self.visitas
 
 	def puede_entrar(self):
-		return self.al_dia
+		return self.al_diaclau
