@@ -14,3 +14,7 @@ Date: 2026-08-26
 Prompt: me encatna como trabajamos, en espelcial el log de los prompts, pero mejor genermos un md aparte y llamalo changelog.md
 Response: Se creó changelog.md para centralizar la bitácora de prompts y respuestas. Se trasladó el registro inicial a este archivo y gemini.md quedó reservado para las instrucciones de trabajo del repositorio.
 Date: 2026-08-26
+
+Prompt: generame un readme para mi repositorio, estilo academico elegante, fantabuloso
+Response: Se creó README.md con una presentación académica del proyecto de POO, sus objetivos de aprendizaje, modelo conceptual, estructura de archivos, instrucciones de ejecución, estado actual y próximos pasos.
+Date: 2026-08-26
